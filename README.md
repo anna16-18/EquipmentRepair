@@ -71,11 +71,11 @@ EquipmentRepair/Data/DbConnection.cs
 
 При необходимости следует изменить настройки подключения:
 
-Host=localhost;
-Port=5432;
-Database=EquipmentRepair;
-Username=postgres;
-Password=пароль;
+* Host=localhost;
+* Port=5432;
+* Database=EquipmentRepair;
+* Username=postgres;
+* Password=пароль;
 
 После настройки подключения необходимо сохранить изменения и выполнить запуск проекта через Visual Studio.
 
